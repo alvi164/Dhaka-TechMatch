@@ -1,3 +1,8 @@
-streamlit>=1.30.0
-openai>=1.0.0
-python-dotenv>=1.0.0
+# Runtime dependencies, bounded to compatible major versions.
+# Ranges (rather than exact pins) are used because no lockfile was
+# previously maintained; the upper caps prevent a future major release
+# from breaking the app silently. Tighten to exact pins after a tested
+# deployment if fully reproducible installs are needed.
+streamlit>=1.40,<2
+openai>=1.50,<3
+python-dotenv>=1.0,<2
