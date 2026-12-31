@@ -7,7 +7,10 @@ illustrative planning simulations, not live job postings.
 
 ROLE_BLUEPRINTS = {
     "Backend Engineer": {
-        "skills": ["python", "java", "node.js", "django", "fastapi", "spring boot", "postgresql", "redis", "docker", "rest api", "microservices"],
+        "skills": [
+            "python", "java", "node.js", "django", "fastapi", "spring boot",
+            "postgresql", "redis", "docker", "rest api", "microservices",
+        ],
         "projects": ["Payment ledger API", "Role-based admin dashboard", "Queue-backed notification service"],
         "companies": ["bKash", "Nagad", "ShopUp", "Brain Station 23"],
     },
@@ -27,12 +30,18 @@ ROLE_BLUEPRINTS = {
         "companies": ["DataSoft", "SSL Wireless", "Brain Station 23", "Remote-first teams"],
     },
     "Data / ML Engineer": {
-        "skills": ["python", "sql", "pandas", "scikit-learn", "machine learning", "etl", "airflow", "postgresql", "dashboard", "statistics"],
+        "skills": [
+            "python", "sql", "pandas", "scikit-learn", "machine learning",
+            "etl", "airflow", "postgresql", "dashboard", "statistics",
+        ],
         "projects": ["Customer churn model", "Job-market skill dashboard", "ETL pipeline for transaction analytics"],
         "companies": ["bKash", "ShopUp", "iFarmer", "Arogga"],
     },
     "Product / QA Engineer": {
-        "skills": ["agile", "jira", "test cases", "api testing", "postman", "automation", "selenium", "analytics", "documentation", "communication"],
+        "skills": [
+            "agile", "jira", "test cases", "api testing", "postman",
+            "automation", "selenium", "analytics", "documentation", "communication",
+        ],
         "projects": ["Regression suite for mobile wallet", "Product requirement document", "Bug triage dashboard"],
         "companies": ["Pathao", "Chaldal", "TigerIT", "Therap Services"],
     },

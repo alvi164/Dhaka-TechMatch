@@ -69,11 +69,16 @@ st.markdown(
     """
     <style>
         .stApp {background: linear-gradient(135deg, #07111f 0%, #0d1b2a 45%, #102a43 100%);}
-        .hero-card {padding: 2rem; border-radius: 1.2rem; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); box-shadow: 0 20px 60px rgba(0,0,0,0.25);}
-        .metric-card {padding: 1rem; border-radius: 1rem; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); min-height: 135px;}
-        .section-card {padding: 1.2rem; border-radius: 1rem; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.10); margin-bottom: 1rem;}
+        .hero-card {padding: 2rem; border-radius: 1.2rem; background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.16); box-shadow: 0 20px 60px rgba(0,0,0,0.25);}
+        .metric-card {padding: 1rem; border-radius: 1rem; background: rgba(255,255,255,0.07);
+            border: 1px solid rgba(255,255,255,0.12); min-height: 135px;}
+        .section-card {padding: 1.2rem; border-radius: 1rem; background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.10); margin-bottom: 1rem;}
         .small-muted {color: #b8c7d9; font-size: 0.95rem;}
-        .footer {position: fixed; left: 0; bottom: 0; width: 100%; background: rgba(7,17,31,0.86); color: #b8c7d9; text-align: center; padding: 8px; font-size: 13px; border-top: 1px solid rgba(255,255,255,0.12); z-index: 99;}
+        .footer {position: fixed; left: 0; bottom: 0; width: 100%; background: rgba(7,17,31,0.86);
+            color: #b8c7d9; text-align: center; padding: 8px; font-size: 13px;
+            border-top: 1px solid rgba(255,255,255,0.12); z-index: 99;}
         div[data-testid="stMetricValue"] {font-size: 2rem;}
     </style>
     """,
@@ -104,7 +109,8 @@ st.markdown(
     <div class="hero-card">
         <h1>🎯 {APP_NAME}</h1>
         <p class="small-muted">{APP_TAGLINE}</p>
-        <p>Benchmark a resume against local hiring expectations, discover missing skills, and generate a practical 90-day plan for Dhaka's competitive tech market.</p>
+        <p>Benchmark a resume against local hiring expectations, discover missing skills,
+        and generate a practical 90-day plan for Dhaka's competitive tech market.</p>
     </div>
     """,
     unsafe_allow_html=True,
@@ -198,7 +204,10 @@ if submitted:
         with tab_market:
             st.subheader("Dhaka-market matched opportunities (simulated)")
             render_openings(openings)
-            st.caption("These are simulated examples for planning, not live vacancies. Verify live openings on Bdjobs, LinkedIn, company career pages, and community groups before applying.")
+            st.caption(
+                "These are simulated examples for planning, not live vacancies. Verify live openings on Bdjobs, "
+                "LinkedIn, company career pages, and community groups before applying."
+            )
 
         with tab_roadmap:
             st.subheader("90-day execution roadmap")
